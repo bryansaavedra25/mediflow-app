@@ -10,6 +10,8 @@ function PanelMedico() {
 
             <p>Sistema de interoperabilidad médica</p>
 
+            <h2>Alertas clínicas activas</h2>
+
             <button onClick={enviarResultado}>
                 Enviar resultado urgente
             </button>
