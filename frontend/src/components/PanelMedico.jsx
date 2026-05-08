@@ -1,19 +1,23 @@
+import { useState } from 'react'
+
 function PanelMedico() {
 
+    const [mensaje, setMensaje] = useState("")
+
     const enviarResultado = () => {
-        alert("Resultado enviado al médico")
+        setMensaje("Resultado enviado al médico")
     }
 
     const alertaAlergia = () => {
-        alert("Alerta: paciente con alergia detectada")
+        setMensaje("Alerta: paciente con alergia detectada")
     }
 
     const alertaMedicamento = () => {
-        alert("Interacción medicamentosa detectada")
+        setMensaje("Interacción medicamentosa detectada")
     }
 
     const alertaLaboratorio = () => {
-        alert("Resultado crítico de laboratorio")
+        setMensaje("Resultado crítico de laboratorio")
     }
 
     return (
@@ -45,6 +49,12 @@ function PanelMedico() {
             <button onClick={alertaLaboratorio}>
                 Resultado crítico
             </button>
+
+            <br /><br />
+
+            <h3>Notificación del sistema:</h3>
+
+            <p>{mensaje}</p>
 
         </div>
     )
